@@ -1,0 +1,99 @@
+Auto-Transcript Start Time:  12:30:57, 18 Nov 2026 India Standard Time 
+Current Directory: "D:\Supersonic nose"
+
+              Welcome to ANSYS Fluent 2026 R1
+
+              Copyright 2026 Synopsys, Inc. and ANSYS, Inc. All rights reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Feb  2 2026 16:32:00 EST  Build Id: 10262  
+ 
+Connected License Server List:	<Non FlexNet Publisher License Server (FNPLS)>
+
+*********************************************
+Info: Your license enables 4-way parallel execution.
+For faster simulations, please start the application with the appropriate parallel options.
+*********************************************
+
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "Yash" (win64).
+Host waiting for connection from Node 0 at 127.0.0.1:51952 
+
+Node 0 connecting to the Host ... connection established.
+
+-----------------------------------------------------------------------------------
+ID    Hostname  Core  O.S.         PID    CPU Model Name                          
+-----------------------------------------------------------------------------------
+n0    Yash      1/12  Windows-x64  7628   AMD Ryzen 5 5600H with Radeon Graphics  
+host  Yash            Windows-x64  32412  AMD Ryzen 5 5600H with Radeon Graphics  
+
+MPI Option Selected: intel
+-----------------------------------------------------------------------------------
+
+Cleanup script file is D:\\Supersonic nose\\cleanup-fluent-Yash-32412.bat
+
+Yash is already loaded (40.7087).                       Process affinity not being set.
+
+Graphics driver currently in use: dx11
+
+(cx-use-window-id 51)
+(cx-set-camera-relative '(0 0 0) '(0 0 0) '(0 0 0) 0 0)
+
+ANSYS Product Improvement Program is enabled for your future runs!
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+Fast-loading "D:\ansys\ANSYS Inc\ANSYS Student\v261\fluent\fluent26.1.0\\addons\afd\lib\hdfio.bin"
+Done.
+
+Reading from Yash:"D:\Supersonic nose\FluentExportFile.cas.h5" in NODE0 mode ...
+  Reading mesh ...
+      165103 cells,     1 cell zone  ...
+         165103 mixed cells,  zone id: 4
+      338439 faces,     6 face zones ...
+         327767 mixed interior faces,  zone id: 1
+           1030 triangular velocity-inlet faces,  zone id: 5
+           1196 triangular wall faces,  zone id: 6
+           5590 triangular wall faces,  zone id: 7
+           1016 triangular pressure-outlet faces,  zone id: 8
+           1840 triangular wall faces,  zone id: 9
+       32278 nodes,     1 node zone  ...
+Warning: reading 2 partition grid onto 1 compute node machine.
+         Combining every 2 partitions.
+  Done.
+
+
+Building...
+     mesh
+     materials,
+     interface,
+     domains,
+	mixture
+     zones,
+	wall_zone5
+	wall_zone3
+	wall_zone2
+	interior-fluid_zone0
+	zone1
+	zone4
+	fluid_zone0
+     parallel,
+The automatic selection for flux type has changed to Rhie-Chow: momentum based.
+
+Done.
+
+> (cx-gui-do cx-activate-item "Information*OK")
+(cx-gui-do cx-set-list-tree-selections "NavigationPane*Frame2*Table1*List_Tree2" (list "Setup|Materials"))
+/exit y
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Auto-Transcript Stop Time:  12:32:28, 18 Nov 2026 India Standard Time 
+Total Transcript Time: 1 Minute 30 Second.
